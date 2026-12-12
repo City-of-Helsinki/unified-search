@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.6.6](https://github.com/City-of-Helsinki/unified-search/compare/graphql-v3.6.5...graphql-v3.6.6) (2026-12-12)
+
+
+### Dependencies
+
+* Bump brace-expansion from 1.1.13 to 1.1.22 in /graphql ([6f8cf69](https://github.com/City-of-Helsinki/unified-search/commit/6f8cf69eaa439c2d58305cf3bcf681dfdd14fefc))
+* Bump cross-spawn from 7.0.6 to 7.1.2 in /graphql ([13b8f82](https://github.com/City-of-Helsinki/unified-search/commit/13b8f827bfba8e1d0e7aca6eb63d3426fb92e4e2))
+* Bump qs from 6.16.0 to 6.17.1 in /graphql ([706d7be](https://github.com/City-of-Helsinki/unified-search/commit/706d7beeb828b516d897516f8a305308cefe81d3))
+
 ## [3.6.5](https://github.com/City-of-Helsinki/unified-search/compare/graphql-v3.6.4...graphql-v3.6.5) (2026-10-26)
 
 
