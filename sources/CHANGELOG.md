@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.6.7](https://github.com/City-of-Helsinki/unified-search/compare/sources-v2.6.6...sources-v2.6.7) (2026-12-15)
+
+
+### Dependencies
+
+* Bump django from 5.2.17 to 5.2.20 in /sources ([af2444a](https://github.com/City-of-Helsinki/unified-search/commit/af2444acef83e99deccc58de37f6506e0f555880))
+
 ## [2.6.6](https://github.com/City-of-Helsinki/unified-search/compare/sources-v2.6.5...sources-v2.6.6) (2026-10-26)
 
 
