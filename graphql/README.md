@@ -46,8 +46,8 @@ for end users of [Unified Search](https://github.com/City-of-Helsinki/unified-se
 
 Requirements defined & provided by [Dockerfile](./Dockerfile):
 
-- Node.js 22
-- Latest Yarn v1
+- Node.js 24
+- pnpm v12.28.0 (version defined in `package.json`)
 
 ## Running
 
@@ -60,8 +60,8 @@ its use is described in the [repository root README](../README.md).
 
 1. Install [requirements](#requirements)
    - Node.js using e.g. [nvm](https://github.com/nvm-sh/nvm) / [nvm-windows](https://github.com/coreybutler/nvm-windows)
-   - Yarn v1 using e.g. [Yarn installation guide](https://classic.yarnpkg.com/lang/en/docs/install/)
-2. Run `yarn start` for development, or `yarn build` & `yarn serve` for production build.
+   - pnpm v12.28.0
+2. Run `pnpm start` for development, or `pnpm build` & `pnpm serve` for production build.
 
 ## Environments
 

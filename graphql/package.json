@@ -5,9 +5,10 @@
   "main": "src/index.ts",
   "type": "module",
   "engines": {
-    "node": ">=22.16.0"
+    "node": "^24",
+    "pnpm": ">=12.28.0"
   },
-  "packageManager": "yarn@1.22.22",
+  "packageManager": "pnpm@12.28.0",
   "scripts": {
     "build": "tsc",
     "start": "nodemon --ext ts src/index.ts --exec tsx",
@@ -17,7 +18,7 @@
     "test:ci": "vitest run --coverage",
     "test:coverage": "vitest run --coverage",
     "lint": "eslint .",
-    "lint:fix": "yarn lint --fix",
+    "lint:fix": "pnpm lint --fix",
     "format": "prettier --write ."
   },
   "author": "",
@@ -51,13 +52,13 @@
     "graphql-tag": "^2.12.6",
     "helmet": "^8.1.0",
     "luxon": "^3.7.2",
-    "vite": "^8.1.6",
-    "vitest": "^4.1.11"
+    "vite": "8.1.7",
+    "vitest": "^4.1.12"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.5",
-    "@vitest/coverage-v8": "4.1.4",
+    "@vitest/coverage-v8": "4.1.12",
     "nodemon": "^3.1.14",
     "prettier": "^3.7.3",
     "tsx": "^4.21.0",
