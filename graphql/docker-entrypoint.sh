@@ -7,7 +7,7 @@ export NODE_OPTIONS="--max-http-header-size=16384"
 if [[ -n "$*" ]]; then
     "$@"
 elif [[ "$DEV_SERVER" = "1" ]]; then
-    npm start
+    pnpm start
 else
-    npm run serve
+    pnpm serve
 fi
