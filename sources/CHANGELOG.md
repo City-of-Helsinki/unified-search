@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.6.8](https://github.com/City-of-Helsinki/unified-search/compare/sources-v2.6.7...sources-v2.6.8) (2027-01-02)
+
+
+### Dependencies
+
+* Bump sqlparse from 0.6.0 to 0.6.1 in /sources ([4f9a05d](https://github.com/City-of-Helsinki/unified-search/commit/4f9a05d45f204fe049bf71cf72440a02489fbc5a))
+
 ## [2.6.7](https://github.com/City-of-Helsinki/unified-search/compare/sources-v2.6.6...sources-v2.6.7) (2026-12-15)
 
 
